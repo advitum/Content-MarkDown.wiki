@@ -2,7 +2,7 @@ Content MarkDown (Cmd) is a simple content management system that lets you manag
 
 Cmd has a powerful plugin interface and comes with some ready to use core plugins.
 
-This demo website leads you through Cmd's functions. If you have any questions, send me an email to <info@advitum.de>.
+This wiki leads you through Cmd's functions. If you have any questions, send me an email to <info@advitum.de>.
 
 
 Format your content with markdown
@@ -73,7 +73,7 @@ In this example, your navigation would look like this:
 
 Notice that index files never appear in the navigation and must not be prepended with an integer.
 
-To include the navigation in a layout or page, simply place "{Navigation}" inside it. This will render the navigation at that position. To remove the home link from the navigation, write "{Navigation|home:false}".
+To include the navigation in a layout or page, simply place &lt;cmd:navigation \&gt; inside it. This will render the navigation at that position. To remove the home link from the navigation, write &lt;cmd:navigation home="false" /&gt;.
 
 At the beginning of each page file, you can add a comment with meta information about the page, for example:
 
@@ -101,16 +101,21 @@ A layout is basically a html file. This is a very simple layout file:
     <!DOCTYPE html>
     <html>
     <head>
-        {Head}
+        <cmd:head />
     </head>
     <body>
-        {Navigation}
-        {Content}
-        {Foot}
+        <cmd:navigation />
+        
+        <cmd:message />
+        <cmd:content />
+        
+        <cmd:foot />
     </body>
     </html>
 
-Notice the placeholders "{Head}", "{Content}" and "{Foot}"! These are required so Cmd can insert the content, stylesheets, scripts and meta information.
+Notice the tags <cmd:head />, <cmd:foot /> and <cmd:content />! These are required so Cmd can insert the content, stylesheets, scripts and meta information.
+
+Additionally, you may place the tags <cmd:message /> and <cmd:navigation /> and <cmd:plugin /> inside the layout.
 
 But basically, you can put any HTML around those placeholders, whatever you need for your layout.
 
@@ -120,7 +125,7 @@ Stylesheets and scripts can be added in the configuration file of your website.
 Configuring the website
 -----------------------
 
-The file content/config.php contains your website's configuration. First, you can define the constants LONG_TITLE and SHORT_TITLE. The long title will be used as the title if no title is provided by the page. The short title will be appended to the title otherwise.
+The file content/config.php contains your website's configuration. First, you can define the constants LONG&#95;TITLE and SHORT&#95;TITLE. The long title will be used as the title if no title is provided by the page. The short title will be appended to the title otherwise.
 
 You also have to configure the database connection. That is what the four DATABASE_* constants are for.
 
