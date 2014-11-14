@@ -7,6 +7,49 @@
 	</thead>
 	<tbody>
 		<tr>
+			<td>0.0.5</td>
+			<td>
+				<ul class="changelog">
+					<li class="changed">Changed placeholder and plugin syntax to use xml tags. This way, parameters can now be a json object.</li>
+					<li class="changed">Improved the styles of forms and errors in the frontend.</li>
+					<li class="added">Added a plugin for google maps.</li>
+				</ul>
+			</td>
+		</tr>
+		<tr>
+			<td>0.0.4</td>
+			<td>
+				<ul class="changelog">
+					<li class="changed">Enhanced the preview function in the backend. The preview link will now only be displayed, if the page is accessable.</li>
+					<li class="changed">Changed the backend and frontend layout to allow for a bigger sidebar and multipe navigation layers.</li>
+					<li class="changed">Session::printMessage() was renamed to Session::getMessage() and now returns the message instead of displaying it.</li>
+					<li class="added">Added form and error styles for the frontend layout.</li>
+					<li class="added">Added a contact form plugin.</li>
+					<li class="added">Added the method Router::here() to return the current pages url</li>
+					<li class="added">Added a proper display of the 404 error</li>
+				</ul>
+			</td>
+		</tr>
+		<tr>
+			<td>0.0.3</td>
+			<td>
+				<ul class="changelog">
+					<li class="changed">Found some labels still in German and translated to English</li>
+					<li class="changed">Extended the Validator class to support custom validation rules and rules from the ValidationRules class</li>
+					<li class="changed">Changed/Fixed backend design (form elements, buttons, form errors, default table layout)</li>
+					<li class="changed">Form::input() now renders superfluous options as html attributes</li>
+					<li class="added">Added ValidationRules class</li>
+					<li class="added">Added user management to the backend</li>
+					<li class="added">Added methods count() and delete() to DB class</li>
+					<li class="added">Added methods create(), update() and delete() to User class</li>
+					<li class="added">Added method Router::redirect()</li>
+					<li class="added">Added method Form::value()</li>
+					<li class="added">Added default backend user (admin)</li>
+					<li class="added">Added links that need confirmation (like deleting)</li>
+				</ul>
+			</td>
+		</tr>
+		<tr>
 			<td>0.0.2</td>
 			<td>
 				<ul class="changelog">
