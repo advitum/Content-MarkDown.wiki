@@ -90,7 +90,7 @@ Note that that all is optional, but if the title is provided, it is used for the
 Using plugins
 -------------
 
-To place a plugin inside a layout or page, simply write the plugin name in curly braces.
+To place a plugin inside a layout or page, simply use the plugin tag &lt;cmd:plugin /&gt;.
 
 
 Building a layout
@@ -113,9 +113,9 @@ A layout is basically a html file. This is a very simple layout file:
     </body>
     </html>
 
-Notice the tags <cmd:head />, <cmd:foot /> and <cmd:content />! These are required so Cmd can insert the content, stylesheets, scripts and meta information.
+Notice the tags &lt;cmd:head /&gt;, &lt;cmd:foot /&gt; and &lt;cmd:content /&gt;! These are required so Cmd can insert the content, stylesheets, scripts and meta information.
 
-Additionally, you may place the tags <cmd:message /> and <cmd:navigation /> and <cmd:plugin /> inside the layout.
+Additionally, you may place the tags &lt;cmd:message /&gt; and &lt;cmd:navigation /&gt; and &lt;cmd:plugin /&gt; inside the layout.
 
 But basically, you can put any HTML around those placeholders, whatever you need for your layout.
 
